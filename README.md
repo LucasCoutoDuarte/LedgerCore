@@ -80,7 +80,7 @@ O RabbitMQ entrega os eventos a quem gera os registros de extrato, sem atrasar a
 ## Arquitetura
 
 ```mermaid
-flowchart LR
+flowchart TB
     C[Cliente] -->|Idempotency-Key| API[API REST]
     API --> R{{"Redis<br/>SET NX EX"}}
     R -->|chave em voo| E409[409 Conflict]
