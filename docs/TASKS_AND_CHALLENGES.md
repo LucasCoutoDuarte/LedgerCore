@@ -4,7 +4,7 @@ Registro por marco. As dificuldades listadas ocorreram de fato durante a constru
 
 ## Estado da verificação
 
-Executado em 2026-12-28, com Docker Engine 29.10.2.
+Executado localmente em 2026-12-28, com Docker Engine 29.10.2.
 
 | Verificação | Resultado |
 | --- | --- |
@@ -12,7 +12,7 @@ Executado em 2026-12-28, com Docker Engine 29.10.2.
 | `docker compose --env-file .env.example config --quiet` | Saída 0 |
 | `docker compose up --build --wait` | `postgres`, `redis`, `rabbitmq` e `app` saudáveis |
 | Exemplos `curl` do README contra a stack | Comportamento igual ao documentado; reconciliação íntegra |
-| Workflow do GitHub Actions | Sintaxe YAML válida; ainda não executado no GitHub |
+| Workflow do GitHub Actions, com Java 21 (2026-12-29) | [Jobs `verify` e `docker` aprovados](https://github.com/LucasCoutoDuarte/LedgerCore/actions/runs/52528234011) |
 
 ## Marco 1: Setup Maven, Flyway e domínio
 
